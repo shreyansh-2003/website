@@ -14,7 +14,7 @@ Plain HTML and CSS, plus one small script (`js/site.js`). No framework, build st
   hover, or, on touch screens, while on screen (`js/site.js` adds `.is-playing`). Off for visitors who
   prefer reduced motion.
 - **Caching:** GitHub Pages caches CSS/JS for 10 minutes, so `index.html` links them as
-  `style.css?v=DATE`. **Bump the `?v=` value whenever you change CSS or JS.** Dark mode follows the
+  `style.css?v=DATE`. **Bump the `?v=` value whenever you change CSS, JS or the photo.** Dark mode follows the
 visitor's system setting. The English/Hindi name swap on hover (header and footer) is CSS only: see `.swap`.
 
 ## Structure
@@ -46,7 +46,7 @@ Opening `index.html` directly in a browser also works.
 | Update the CV | Replace `assets/Shreyansh_Padarha_CV.pdf`, keeping the filename. |
 | Add a paper | Copy an `<li class="pub">` block inside `<ol class="pubs">` (newest first). Wrap my name in `<span class="me">` and the venue in `<span class="venue">`. Draw an inline SVG for it inside `<figure class="pub-art">` (see the comment above the list in `index.html`), and add its hover animation under "Paper illustrations" in `css/style.css`. |
 | Add a position, award or teaching role | Copy an `<li>` in the matching `<ol class="timeline">`. |
-| Change the photo | Replace `assets/img/profile.jpg` (5:6 portrait, about 600 × 715). |
+| Change the photo | Replace `assets/img/profile.jpg` (5:6 portrait, about 600 × 715), then bump the `?v=` on its `<img>` and `og:image` in `index.html` so visitors get the new photo without a hard refresh. |
 | Change colours or fonts | Edit the variables at the top of `css/style.css` (light palette in `:root`, dark palette in both dark blocks), then bump `?v=` in `index.html`. |
 
 ## Deployment
